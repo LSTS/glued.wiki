@@ -1,7 +1,7 @@
 1. Populate uSD with glued's ./mkdisk
 2. Insert uSD on BBB (do not power it up)
-3. Get a 5V power transformer + a USB <-> TTL cable
-4. Open a terminal emulator with 115200, 8n1
+3. Get a 5V power transformer + a USB <-> TTL cable (e.g., FTDI cable: https://www.adafruit.com/products/70)
+4. Open a terminal emulator with 115200, 8n1 (e.g., gtkterm -p /dev/mmcblk0 -s 115200)
 5. Connect everything except the power transformer
 6. Press a black button in BBB near USB connector, and keep pressing it while powering BBB
 7. Release black button when you read "Uncompressing Kernel" or similar
