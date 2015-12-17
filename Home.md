@@ -1,1 +1,1 @@
-Welcome to the glued wiki!
+[Versioning Scheme](Versioning Scheme)
