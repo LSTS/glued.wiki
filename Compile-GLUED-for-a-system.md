@@ -1,5 +1,17 @@
 # Compilation
 
+After you clone the GLUED's repository `cd` into it.
+
+## 0. Docker
+
+This step is optional, but very advisable that you don't skip. It creates a docker environment with the "correct" toolchain (`gcc`, etc) versions for you to compile GLUED in a consistent manner and without errors.
+
+`cd docker`
+
+`make && make shell`
+
+After the last command is finished a new shell will open, in glued's folder, but inside the docker environment.
+
 ## 1. Generate system's configuration
 
 `./mkconfig.bash <system's name>`
