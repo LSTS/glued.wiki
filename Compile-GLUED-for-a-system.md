@@ -41,7 +41,7 @@ What you have to do next to update your system's GLUED will depend. If you want 
 
 `scp <glued-archive-file.tar.bz2> <username>@<ip address>:/opt/lsts/glued/`
 
-and then you just need to reboot you system. Note that this will only change the `/` folder and nothing will happen to the files under `/opt/lsts`.
+and then you just need to reboot you system (or ssh into it, and run `services upgrade start`). Note that this will only change the `/` folder and nothing will happen to the files under `/opt/lsts`.
 
 On the other hand if you want to do a clean or first install then connect the disk, sd card, etc to your computer and run:
 
