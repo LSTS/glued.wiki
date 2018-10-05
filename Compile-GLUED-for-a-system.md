@@ -23,11 +23,11 @@ E.g. if you want to compile GLUED for `lauv-noptilus-2`:
 ## 2. Compile packages
 In this step you'll compile all required packages by your system.
 
-`./mkconfig.bash <system-folder/system-name.bash>`
+`./mksystem.bash <system-folder/system-name.bash>`
 
 E.g.
 
-`./mkconfig.bash lctr-a6xx/lauv-noptilus-2.bash`
+`./mksystem.bash lctr-a6xx/lauv-noptilus-2.bash`
 
 ## 4. Generate rootfs
 
@@ -45,6 +45,6 @@ and then you just need to reboot you system (or ssh into it, and run `services u
 
 On the other hand if you want to do a clean or first install then connect the disk, sd card, etc to your computer and run:
 
-`./mkdisk.bash <system-folder/system-name.bash>`
+`./mkdisk.bash <system-folder/system-name.bash> <block_device>`
 
 This will **format** the disk, create the necessary partitions and "flash" the rootfs into it. After it finishes just plug the disk into your system.
