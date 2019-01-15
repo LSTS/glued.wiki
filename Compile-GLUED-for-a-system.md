@@ -11,6 +11,7 @@ This step is optional, but very advisable that you don't skip. It creates a dock
 `make && make shell`
 
 In some cases you may need to use a different DNS (from 8.8.8.8), for that use the command:
+
 `make && make shell --dns=10.0.0.1`
 
 After the last command is finished a new shell will open, in glued's folder, but inside the docker environment.
