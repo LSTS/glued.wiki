@@ -24,6 +24,9 @@ E.g. if you want to compile GLUED for `lauv-noptilus-2`:
 
 `./mkconfig.bash lauv-noptilus-2`. This will create a folder called `lctr-a6xx` with the configuration file `lauv-noptilus-2.bash` with all variables needed for GLUED. You can check the `systems` folder to check all available systems as well as their configuration and required packages.
 
+To see the list of available systems
+`./mkconfig.bash list`
+
 ## 2. Compile packages
 In this step you'll compile all required packages by your system.
 
