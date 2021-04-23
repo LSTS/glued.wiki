@@ -6,9 +6,6 @@ After you clone the GLUED's repository `cd` into it.
 
 This step is optional, but very advisable that you don't skip. It creates a docker environment with the "correct" toolchain (`gcc`, etc) versions for you to compile GLUED in a consistent manner and without errors.
 
-To install the docker on Debian / Ubuntu / Mint distributions
-`sudo apt install docker docker.io`
-
 `cd docker`
 
 `make && make shell`
@@ -18,6 +15,9 @@ In some cases you may need to use a different DNS (from 8.8.8.8), for that use t
 `make && make shell DNS=8.8.4.4`
 
 After the last command is finished a new shell will open, in glued's folder, but inside the docker environment.
+
+To install the docker on Debian / Ubuntu / Mint distributions
+`sudo apt install docker docker.io`
 
 ## 1. Generate system's configuration
 
