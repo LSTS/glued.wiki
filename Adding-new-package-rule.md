@@ -47,22 +47,29 @@ target_install()
 
 ```
 *Description of the fields:
-> version
+> version - Defines the name/version of the "source" package to use
 
-> url
+> url - Defines the address from which to download the "source"
 
-> md5
+> md5 - Value that will have to match the md5 calculated, after downloading the "source". In this way it is possible to check if the downloaded "source" is corrupted or if the "original".
 
-> configure
+> configure - Where pre-configuration is done for compiling the package. In some packages this step may not be necessary.
 
-> build
+> build - Section for compiling the source, with the respective flags existing in the system configuration file, generated initially (lctr-rpi4/template.bash)
 
-> host_install
+> host_install - Section to install the package on the system's cross-compile toolchain. In some packages this step may not be necessary.
 
-> target_install
+> target_install - Section to install the package on the system's rootfs. In some packages this step may not be necessary.
 
 
 # Adding rules to a system for a cross-compiled package
+* In order to add the rule to the system to be created (**For this example**)
+
+> Go to the `systems/lctr-rpi4` folder
+
+> Open file template.cfg
+
+> Add `x264` to section `cfg_packages` -> cfg_packages="$cfg_packages gdb rpi4cfs/5uart opencv/v4.x `x264`"
 
 # Create a valid system toolchain
 
