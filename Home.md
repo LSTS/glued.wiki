@@ -11,4 +11,4 @@ GLUED (GNU/Linux Uniform Environment Distribution) is a minimal Linux Operating 
 ## Tutorials 
 
 * [[Compile GLUED for a system]]
-* [[Adding new packages]]
+* [[Adding new package/rule]]
