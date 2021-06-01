@@ -69,4 +69,6 @@ target_install()
 ```sh
 ./mkconfig.bash template
 ./mksystem.bash lctr-rpi4/template.bash 
+./pkrootfs.bash lctr-rpi4/template.bash       `Create OS for system (sysroot)`
+./pktoolchain.bash lctr-rpi4/template.bash    `Create toolchain for cross-compile system` 
 ```
