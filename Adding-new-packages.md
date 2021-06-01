@@ -1,11 +1,13 @@
-This tutorial will guide you in the process of adding a new package to GLUED. We will use the [GNU Hello](https://www.gnu.org/software/hello/) package as an example. In order to configure and build the new package we will need a valid toolchain in place, in this tutorial we are going to use the system _**qemu-i686**_.
+This tutorial will guide you in the process of adding a new package to GLUED. We will use the [x264](https://download.videolan.org/x264/snapshots/) package as an example. In order to configure and build the new package we will need a valid toolchain in place, in this tutorial we are going to use the system _**lctr-rpi4**_.
+
+# Creating rules for a cross-compiled package
+
+# Adding rules to a system for a cross-compiled package
 
 # Create a valid system toolchain
 
 ```sh
-./mkconfig.bash qemu-i686
-./mksystem.bash qemu-i686/qemu-i686.bash 
+./mkconfig.bash template
+./mksystem.bash lctr-rpi4/template.bash 
 ```
-
-# Adding rules for a cross-compiled package
 
