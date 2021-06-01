@@ -71,7 +71,7 @@ target_install()
 
 > Create the system configuration file again. `Create a valid system toolchain`
 
-# Create a valid system toolchain
+# Create a system toolchain ([[Compile GLUED for a system]])
 
 ```sh
 ./mkconfig.bash template
