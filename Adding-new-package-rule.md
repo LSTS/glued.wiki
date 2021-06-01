@@ -44,7 +44,6 @@ target_install()
 {
   $cmd_cp "$cfg_dir_toolchain_sysroot/usr/bin/x264" "$cfg_dir_rootfs/usr/bin"
 }
-
 ```
 *Description of the fields:
 > version - Defines the name/version of the "source" package to use
@@ -61,7 +60,6 @@ target_install()
 
 > target_install - Section to install the package on the system's rootfs. In some packages this step may not be necessary.
 
-
 # Adding rules to a system for a cross-compiled package
 * In order to add the rule to the system to be created (**For this example**)
 
@@ -70,6 +68,8 @@ target_install()
 > Open file template.cfg
 
 > Add `x264` to section `cfg_packages` -> cfg_packages="$cfg_packages gdb rpi4cfs/5uart opencv/v4.x `x264`"
+
+> Create the system configuration file again. `Create a valid system toolchain`
 
 # Create a valid system toolchain
 
