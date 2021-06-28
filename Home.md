@@ -12,3 +12,4 @@ GLUED (GNU/Linux Uniform Environment Distribution) is a minimal Linux Operating 
 
 * [[Compile GLUED for a system]]
 * [[Adding new package rule]]
+* [[GLUED on BeagleBone Black: How to install and run from microSD card]]
