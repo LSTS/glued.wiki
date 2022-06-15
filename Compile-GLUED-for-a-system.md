@@ -42,25 +42,31 @@ E.g.
 `./mksystem.bash lctr-a6xx/lauv-noptilus-2.bash`
 
 ## 3. Generate toolchain
-In this step you'll generate the toolchain required to cross-compile dune to your system later.
 
 `./pktoolchain.bash <system-folder/system-name.bash>`
 
+This will generate an archive `glued-<date>.<vehicle-name>-toolchain-<cpu-architecture>.tar.bz2` with the toolchain required to cross-compile dune to your system later.
+
 ## 4. Generate rootfs
-This step will generate an archive `.tar.bz2` file with all the files and structure which will be your system disk's root partition (binaries, configuration files, etc)
 
 `./pkrootfs.bash <system-folder/system-name.bash>`
 
+This will generate an archive `dune-<date>.<vehicle-name>-rootfs.tar.bz2` with all the files and structure which will be your system disk's root partition (binaries, configuration files, etc)
+
 ## 5. Update GLUED in your system
 
-What you have to do next to update your system's GLUED will depend. If you want to update an existing GLUED instalation then you just copy the archive into the folder `/opt/lsts/glued` in your system's disk:
+_Don't forget to exit docker before running the next commands!_
 
-`scp <glued-archive-file.tar.bz2> <username>@<ip address>:/opt/lsts/glued/`
+What you have to do next to update your system's GLUED will depend. 
 
-and then you just need to reboot you system (or ssh into it, and run `services upgrade start`). Note that this will only change the `/` folder and nothing will happen to the files under `/opt/lsts`.
+**To update an existing GLUED installation**, copy the archive into the folder `/opt/lsts/glued` in your system's disk:
 
-On the other hand if you want to do a clean or first install then connect the disk, sd card, etc to your computer and run:
+`scp <system-folder/glued-rootfs-file.tar.bz2> <username>@<ip address>:/opt/lsts/glued/`
 
-`./mkdisk.bash <system-folder/system-name.bash> <block_device>`
+and then you just need to reboot you system (or ssh into it, and run `services dune restart`). Note that this will only change the `/` folder and nothing will happen to the files under `/opt/lsts`.
+
+**To do a clean or first install**, connect the disk to your computer and run:
+
+`sudo ./mkdisk.bash <system-folder/system-name.bash> <block_device>`
 
 This will **format** the disk, create the necessary partitions and "flash" the rootfs into it. After it finishes just plug the disk into your system.
