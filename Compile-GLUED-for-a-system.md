@@ -4,7 +4,7 @@ After you clone the GLUED's repository `cd` into it.
 
 ## 0. Docker
 
-This step is optional, but very advisable that you don't skip. It creates a docker environment with the "correct" toolchain (`gcc`, etc) versions for you to compile GLUED in a consistent manner and without errors.
+This step creates a docker environment with the "correct" toolchain (`gcc`, etc) versions for you to compile GLUED in a consistent manner and without errors.
 
 `cd docker`
 
@@ -19,13 +19,15 @@ After the last command is finished a new shell will open, in glued's folder, but
 To install the docker on Debian / Ubuntu / Mint distributions
 `sudo apt install docker docker.io`
 
-## 1. Generate system's configuration
+## 1. Generate system's configuration file
 
 `./mkconfig.bash <system's name>`
 
 E.g. if you want to compile GLUED for `lauv-noptilus-2`:
 
-`./mkconfig.bash lauv-noptilus-2`. This will create a folder called `lctr-a6xx` with the configuration file `lauv-noptilus-2.bash` with all variables needed for GLUED. You can check the `systems` folder to check all available systems as well as their configuration and required packages.
+`./mkconfig.bash lauv-noptilus-2`
+
+This will create a folder called `lctr-a6xx` with the configuration file `lauv-noptilus-2.bash` with all variables needed for GLUED. You can check the `systems` folder to check all available systems as well as their configuration and required packages.
 
 To see the list of available systems
 `./mkconfig.bash list`
@@ -39,11 +41,15 @@ E.g.
 
 `./mksystem.bash lctr-a6xx/lauv-noptilus-2.bash`
 
+## 3. Generate toolchain
+In this step you'll generate the toolchain required to cross-compile dune to your system later.
+
+`./pktoolchain.bash <system-folder/system-name.bash>`
+
 ## 4. Generate rootfs
+This step will generate an archive `.tar.bz2` file with all the files and structure which will be your system disk's root partition (binaries, configuration files, etc)
 
 `./pkrootfs.bash <system-folder/system-name.bash>`
-
-This step will generate an archive `.tar.bz2` file with all the files and structure which will be your system disk's root partition (binaries, configuration files, etc)
 
 ## 5. Update GLUED in your system
 
